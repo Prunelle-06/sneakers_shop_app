@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 
 import 'home.dart';
+import 'details.dart';
 
 
 void main() {
